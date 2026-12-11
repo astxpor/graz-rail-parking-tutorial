@@ -17,7 +17,7 @@ You do not need to install packages or run a build step :)
 
 ## Files in this folder
 - index.html: Sets up the page title, station buttons and map box.
-- style.css: Controls the colors, spacing, and height.
+- style.css: colors, spacing, and height.
 - app.js: Loads the GeoJSON file, draws the markers, adds popups, the jump buttons and updates the visible counts when the map moves.
 - data/graz-rail-parking.geojson: The exported OpenStreetMap data for the area.
 - tutorial-notebook.md: My step by step notes.
