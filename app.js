@@ -11,8 +11,8 @@ const points = [];
 
 function getColor(tags) {
   if (tags.railway) return "#7b0e07";                 // Red: Rail (offical ÖBB Railjet color ;)
-  if (tags.amenity === "bicycle_parking") return "#3e5e36"; // Green: Bike
-  return "#1f1ce1";                                   // Blue: Car
+  if (tags.amenity === "bicycle_parking") return "#6bc355"; // Green: Bike
+  return "#2c5fce";                                   // Blue: Car
 }
 
 function updateStats() {
