@@ -40,7 +40,7 @@ fetch("./data/graz-rail-parking.geojson")
         const tags = feature.properties || {};
         points.push({ latlng, tags });
         return L.circleMarker(latlng, {
-          radius: tags.railway ? 8 : 6,
+          radius: tags.railway ? 8 : 9,
           color: "#222",
           fillColor: getColor(tags),
           fillOpacity: 0.9,
@@ -57,6 +57,7 @@ fetch("./data/graz-rail-parking.geojson")
         );
       }
     }).addTo(map);
+    
 
     updateStats();
     map.on("moveend", updateStats);
