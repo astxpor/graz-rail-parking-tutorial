@@ -1,0 +1,3524 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-11T09:19:50Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/25528260",
+      "properties": {
+        "@id": "node/25528260",
+        "ele": "364",
+        "name": "Graz Hauptbahnhof",
+        "operator": "ÖBB-Infrastruktur AG",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:position": "211.4",
+        "railway:position:exact": "211.355",
+        "railway:ref": "G",
+        "ref:ibnr": "8100173",
+        "short_name": "Graz Hbf",
+        "uic_name": "Graz Hbf",
+        "uic_ref": "8103171",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4165166,
+          47.0723984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/33263435",
+      "properties": {
+        "@id": "way/33263435",
+        "access": "private",
+        "amenity": "parking",
+        "capacity": "6",
+        "capacity:disabled": "no",
+        "parking": "surface",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4083361,
+          47.0651953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/33263436",
+      "properties": {
+        "@id": "way/33263436",
+        "access": "private",
+        "amenity": "parking",
+        "capacity": "30",
+        "capacity:disabled": "2",
+        "parking": "surface",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4086512,
+          47.0647175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/86256224",
+      "properties": {
+        "@id": "way/86256224",
+        "access": "private",
+        "amenity": "parking",
+        "fee": "yes",
+        "parking": "surface",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4230639,
+          47.0650223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/94336495",
+      "properties": {
+        "@id": "way/94336495",
+        "amenity": "parking",
+        "building": "garage",
+        "layer": "-1",
+        "name": "Leiner Tiefgarge",
+        "parking": "underground",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4213807,
+          47.0702886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/106624650",
+      "properties": {
+        "@id": "way/106624650",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.423475,
+          47.0707247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/110378754",
+      "properties": {
+        "@id": "way/110378754",
+        "access": "yes",
+        "amenity": "parking",
+        "building": "yes",
+        "building:colour": "grey",
+        "building:levels": "2",
+        "capacity": "460",
+        "covered": "yes",
+        "fee": "yes",
+        "name": "P+R GKB-Center",
+        "opening_hours": "Mo-Su,PH 00:00-24:00",
+        "park_ride": "bus;tram;train",
+        "parking": "multi-storey",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "phone": "+43 50 626 3464",
+        "roof:shape": "flat",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4160573,
+          47.0694948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/134657106",
+      "properties": {
+        "@id": "way/134657106",
+        "access": "destination",
+        "amenity": "parking",
+        "operator": "St. Lukas",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4211243,
+          47.0649525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/139485412",
+      "properties": {
+        "@id": "way/139485412",
+        "access": "customers",
+        "amenity": "parking",
+        "covered": "partial",
+        "fee": "no",
+        "parking": "surface",
+        "source": "survey",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4081272,
+          47.0705453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/141466824",
+      "properties": {
+        "@id": "way/141466824",
+        "access": "customers",
+        "amenity": "parking",
+        "maxstay": "1 hour",
+        "name": "Parkplatz Spar",
+        "operator": "Spar",
+        "parking": "surface",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4233163,
+          47.0687181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/144773396",
+      "properties": {
+        "@id": "way/144773396",
+        "access": "private",
+        "amenity": "parking",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4209264,
+          47.0745235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/146175923",
+      "properties": {
+        "@id": "way/146175923",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4214361,
+          47.0740743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/149110399",
+      "properties": {
+        "@id": "way/149110399",
+        "access": "yes",
+        "amenity": "parking",
+        "capacity": "6",
+        "fee": "no",
+        "maxstay": "10 minutes",
+        "park_ride": "yes",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4173193,
+          47.0740248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/161094215",
+      "properties": {
+        "@id": "way/161094215",
+        "access": "customers",
+        "amenity": "parking",
+        "fee": "no",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4078697,
+          47.0760474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/162944007",
+      "properties": {
+        "@id": "way/162944007",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "source": "survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4082198,
+          47.0739556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/162944010",
+      "properties": {
+        "@id": "way/162944010",
+        "access": "customers",
+        "amenity": "parking",
+        "fee": "no",
+        "parking": "surface",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4082053,
+          47.0747328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/164616861",
+      "properties": {
+        "@id": "way/164616861",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "30",
+        "capacity:area": "47",
+        "covered": "no",
+        "fixme": "genaue Anzahl Bügel",
+        "moped": "yes",
+        "motorcycle": "yes",
+        "note": "wesentlich mehr als 5 grüne Bügel. \"Einspurige\"",
+        "operator": "Stadt Graz",
+        "source": "geoimage.at, survey",
+        "source:capacity:area": "Stadt Graz OGD",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4224771,
+          47.0740036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/172201454",
+      "properties": {
+        "@id": "way/172201454",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "capacity:area": "10",
+        "operator": "Stadt Graz",
+        "source": "survey",
+        "source:capacity:area": "Stadt Graz OGD",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4198139,
+          47.0693241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/173094906",
+      "properties": {
+        "@id": "way/173094906",
+        "access": "customers",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4192563,
+          47.0737415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/179850572",
+      "properties": {
+        "@id": "way/179850572",
+        "access": "yes",
+        "amenity": "parking",
+        "capacity": "9",
+        "fee": "no",
+        "maxstay": "10 minutes",
+        "name": "Kiss-and-Ride",
+        "parking": "surface",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4176186,
+          47.0732368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/179850574",
+      "properties": {
+        "@id": "way/179850574",
+        "access": "yes",
+        "amenity": "parking",
+        "capacity": "8",
+        "fee": "no",
+        "maxstay": "10 minutes",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4174266,
+          47.0737675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/179850575",
+      "properties": {
+        "@id": "way/179850575",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "bike_ride": "yes",
+        "capacity": "284",
+        "capacity:area": "295",
+        "covered": "no",
+        "operator": "Stadt Graz",
+        "source:capacity": "Stadt Graz OGD",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4178756,
+          47.0730755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/180367495",
+      "properties": {
+        "@id": "way/180367495",
+        "access": "customers",
+        "amenity": "parking",
+        "fee": "no",
+        "source": "survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4087152,
+          47.0698598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/184674770",
+      "properties": {
+        "@id": "way/184674770",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "source": "bing 2011",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4177423,
+          47.0645173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/184674771",
+      "properties": {
+        "@id": "way/184674771",
+        "access": "customers",
+        "amenity": "parking",
+        "parking": "surface",
+        "source": "bing 2011",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4174363,
+          47.06555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/184674772",
+      "properties": {
+        "@id": "way/184674772",
+        "access": "customers",
+        "amenity": "parking",
+        "fee": "no",
+        "parking": "surface",
+        "source": "bing 2011",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4127059,
+          47.0651934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/193651723",
+      "properties": {
+        "@id": "way/193651723",
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "shed",
+        "bike_ride": "yes",
+        "building": "roof",
+        "capacity": "438",
+        "covered": "yes",
+        "fee": "no",
+        "opening_hours": "24/7",
+        "source": "http://www.graz.at/cms/beitrag/10205003/4915218/",
+        "supervised": "no",
+        "surveillance": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4187156,
+          47.0720265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/195863022",
+      "properties": {
+        "@id": "way/195863022",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "source": "survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4093343,
+          47.073359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/199614013",
+      "properties": {
+        "@id": "way/199614013",
+        "access": "customers",
+        "amenity": "parking",
+        "fee": "no",
+        "parking": "surface",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4079412,
+          47.0679212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/203676419",
+      "properties": {
+        "@id": "way/203676419",
+        "access": "private",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "hanging",
+        "capacity": "80",
+        "covered": "yes",
+        "source": "survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4126302,
+          47.0706056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/203676421",
+      "properties": {
+        "@id": "way/203676421",
+        "access": "customers",
+        "amenity": "parking",
+        "fee": "no",
+        "parking": "street_side",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4180058,
+          47.0712865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/217466726",
+      "properties": {
+        "@id": "way/217466726",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.419669,
+          47.0744211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/219468331",
+      "properties": {
+        "@id": "way/219468331",
+        "access": "customers",
+        "amenity": "parking",
+        "fee": "yes",
+        "name": "Hotel Daniel",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.418014,
+          47.0715967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/221955753",
+      "properties": {
+        "@id": "way/221955753",
+        "access": "customers",
+        "amenity": "parking",
+        "capacity:disabled": "1",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4087954,
+          47.0704566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/232406900",
+      "properties": {
+        "@id": "way/232406900",
+        "access": "private",
+        "amenity": "parking",
+        "check_date": "2024-04-15",
+        "name": "Siemens Parkplatz",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4123706,
+          47.0712843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/239062496",
+      "properties": {
+        "@id": "way/239062496",
+        "access": "private",
+        "addr:city": "Graz",
+        "addr:country": "AT",
+        "addr:housenumber": "75a",
+        "addr:postcode": "8020",
+        "addr:street": "Prankergasse",
+        "amenity": "parking",
+        "building": "garage",
+        "parking": "multi-storey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4191301,
+          47.0684134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/271108402",
+      "properties": {
+        "@id": "way/271108402",
+        "access": "private",
+        "amenity": "parking",
+        "description": "Mitarbeiterparkplatz FH",
+        "fee": "no",
+        "park_ride": "no",
+        "parking": "surface",
+        "surface": "paved",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.410086,
+          47.0690954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/279849357",
+      "properties": {
+        "@id": "node/279849357",
+        "access": "yes",
+        "addr:city": "Graz",
+        "addr:country": "AT",
+        "addr:housenumber": "20",
+        "addr:postcode": "8020",
+        "addr:street": "Europaplatz",
+        "amenity": "parking",
+        "fee": "yes",
+        "name": "TG Bahnhofcenter",
+        "parking": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4192738,
+          47.0707801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/280730679",
+      "properties": {
+        "@id": "node/280730679",
+        "access": "yes",
+        "addr:city": "Graz",
+        "addr:country": "AT",
+        "addr:housenumber": "2",
+        "addr:postcode": "8020",
+        "addr:street": "Babenbergerstraße",
+        "amenity": "parking",
+        "fee": "yes",
+        "layer": "-1",
+        "name": "Metahoftiefgarage",
+        "parking": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4213227,
+          47.0720982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288696783",
+      "properties": {
+        "@id": "way/288696783",
+        "access": "yes",
+        "amenity": "parking",
+        "capacity": "16",
+        "fee": "yes",
+        "maxstay": "1 hour",
+        "park_ride": "yes",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4170511,
+          47.0737974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/302593474",
+      "properties": {
+        "@id": "node/302593474",
+        "access": "private",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "building",
+        "capacity": "275",
+        "covered": "yes",
+        "fee": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4174168,
+          47.0717177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/315751398",
+      "properties": {
+        "@id": "way/315751398",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4140282,
+          47.0711699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/315751405",
+      "properties": {
+        "@id": "way/315751405",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4136471,
+          47.0710558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/329554781",
+      "properties": {
+        "@id": "node/329554781",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "capacity:area": "20",
+        "covered": "no",
+        "note": "4 graue Bügel",
+        "operator": "Stadt Graz",
+        "source:capacity:area": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4200076,
+          47.0715938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/350157750",
+      "properties": {
+        "@id": "way/350157750",
+        "access": "private",
+        "amenity": "parking",
+        "layer": "-1",
+        "parking": "underground",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.412617,
+          47.0754372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/352066464",
+      "properties": {
+        "@id": "way/352066464",
+        "access": "customers",
+        "amenity": "parking",
+        "parking": "surface",
+        "surface": "paved",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4118439,
+          47.0665924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/352066465",
+      "properties": {
+        "@id": "way/352066465",
+        "access": "customers",
+        "amenity": "parking",
+        "parking": "surface",
+        "surface": "paved",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4130068,
+          47.0667965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/434338308",
+      "properties": {
+        "@id": "way/434338308",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "two-tier",
+        "bike_ride": "yes",
+        "capacity": "220",
+        "covered": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4173519,
+          47.073505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/460960150",
+      "properties": {
+        "@id": "way/460960150",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4209983,
+          47.0669352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/467610722",
+      "properties": {
+        "@id": "way/467610722",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4165786,
+          47.066103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/469667537",
+      "properties": {
+        "@id": "way/469667537",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4133644,
+          47.0741893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/648214831",
+      "properties": {
+        "@id": "way/648214831",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4113872,
+          47.0750711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/655714524",
+      "properties": {
+        "@id": "way/655714524",
+        "access": "private",
+        "amenity": "parking",
+        "capacity": "4",
+        "parking": "surface",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4074474,
+          47.0648548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/655714525",
+      "properties": {
+        "@id": "way/655714525",
+        "access": "private",
+        "amenity": "parking",
+        "capacity": "11",
+        "parking": "surface",
+        "surface": "compacted",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4075407,
+          47.064651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/655714526",
+      "properties": {
+        "@id": "way/655714526",
+        "access": "private",
+        "amenity": "parking",
+        "capacity": "15",
+        "parking": "surface",
+        "surface": "compacted",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4077113,
+          47.064285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/671599439",
+      "properties": {
+        "@id": "way/671599439",
+        "access": "yes",
+        "amenity": "parking",
+        "fee": "yes",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4167443,
+          47.07367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/676289782",
+      "properties": {
+        "@id": "way/676289782",
+        "access": "customers",
+        "amenity": "parking",
+        "charge": "2.00 EUR/hour",
+        "fee": "yes",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4079879,
+          47.0686725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/701840937",
+      "properties": {
+        "@id": "way/701840937",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "shed",
+        "building": "yes",
+        "covered": "yes",
+        "fee": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4067317,
+          47.0690927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/724229682",
+      "properties": {
+        "@id": "way/724229682",
+        "access": "private",
+        "amenity": "parking",
+        "capacity": "60",
+        "parking": "surface",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4073583,
+          47.0644135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/772546495",
+      "properties": {
+        "@id": "way/772546495",
+        "access": "customers",
+        "amenity": "parking",
+        "operator": "MTI Metalltechnik",
+        "operator:type": "business",
+        "parking": "surface",
+        "source": "aerial imagery",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4061326,
+          47.0727402
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/933884743",
+      "properties": {
+        "@id": "node/933884743",
+        "access": "yes",
+        "addr:city": "Graz",
+        "addr:country": "AT",
+        "addr:housenumber": "85",
+        "addr:postcode": "8020",
+        "addr:street": "Bahnhofgürtel",
+        "amenity": "parking",
+        "fee": "yes",
+        "layer": "-1",
+        "name": "TG Annenpassage",
+        "park_ride": "yes",
+        "parking": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4186045,
+          47.0726846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/956554424",
+      "properties": {
+        "@id": "way/956554424",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4102843,
+          47.0745332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/956554425",
+      "properties": {
+        "@id": "way/956554425",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4114449,
+          47.0746546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/974664726",
+      "properties": {
+        "@id": "way/974664726",
+        "access": "private",
+        "amenity": "parking",
+        "park_ride": "no",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4119515,
+          47.0715066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/974664727",
+      "properties": {
+        "@id": "way/974664727",
+        "access": "private",
+        "amenity": "parking",
+        "park_ride": "no",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4118992,
+          47.0716728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/974664728",
+      "properties": {
+        "@id": "way/974664728",
+        "access": "private",
+        "amenity": "parking",
+        "park_ride": "no",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4118433,
+          47.0718413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/979491722",
+      "properties": {
+        "@id": "way/979491722",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4149884,
+          47.0721954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/979491723",
+      "properties": {
+        "@id": "way/979491723",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4147616,
+          47.0725018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/979491724",
+      "properties": {
+        "@id": "way/979491724",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4146845,
+          47.0726136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1001244136",
+      "properties": {
+        "@id": "node/1001244136",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity": "100",
+        "covered": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4228715,
+          47.0649466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1105752462",
+      "properties": {
+        "@id": "way/1105752462",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4069533,
+          47.0709976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1177114124",
+      "properties": {
+        "@id": "way/1177114124",
+        "access": "private",
+        "amenity": "parking",
+        "building": "garages",
+        "layer": "-1",
+        "location": "underground",
+        "parking": "underground",
+        "surface": "paved",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4081243,
+          47.0659172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1203979388",
+      "properties": {
+        "@id": "way/1203979388",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "surface": "paving_stones",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4092379,
+          47.0655242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1204487809",
+      "properties": {
+        "@id": "way/1204487809",
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "57",
+        "covered": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4146302,
+          47.0728017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1204487810",
+      "properties": {
+        "@id": "way/1204487810",
+        "access": "private",
+        "amenity": "bicycle_parking",
+        "building": "shed",
+        "covered": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4144217,
+          47.0730589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1204487811",
+      "properties": {
+        "@id": "way/1204487811",
+        "access": "private",
+        "amenity": "bicycle_parking",
+        "building": "shed",
+        "covered": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4145579,
+          47.0730853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1209170476",
+      "properties": {
+        "@id": "way/1209170476",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4193553,
+          47.0729838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1209182396",
+      "properties": {
+        "@id": "way/1209182396",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4198173,
+          47.0739641
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1209182401",
+      "properties": {
+        "@id": "way/1209182401",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.421925,
+          47.0741864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1216814567",
+      "properties": {
+        "@id": "way/1216814567",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "lane",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4096138,
+          47.0738508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1219829476",
+      "properties": {
+        "@id": "way/1219829476",
+        "amenity": "parking",
+        "building": "garages",
+        "building:levels": "0",
+        "building:levels:underground": "1",
+        "layer": "-1",
+        "parking": "underground",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.422585,
+          47.0672633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1222915621",
+      "properties": {
+        "@id": "way/1222915621",
+        "access": "private",
+        "amenity": "parking",
+        "capacity": "21",
+        "fee": "yes",
+        "operator": "WEG Idlhofgasse 32",
+        "operator:type": "private",
+        "parking": "surface",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.423048,
+          47.0680751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1233851694",
+      "properties": {
+        "@id": "way/1233851694",
+        "access": "yes",
+        "amenity": "parking",
+        "building:levels": "0",
+        "building:levels:underground": "2",
+        "building:part": "garages",
+        "check_date": "2023-12-24",
+        "fee": "yes",
+        "layer": "-2",
+        "location": "underground",
+        "name": "Sammelgarage Quartier 1",
+        "note": "Outline estimated.",
+        "parking": "underground",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:nfc": "yes",
+        "surface": "concrete",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4110472,
+          47.0645362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1238177743",
+      "properties": {
+        "@id": "way/1238177743",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "surface": "paved",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4128625,
+          47.075413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1239235203",
+      "properties": {
+        "@id": "node/1239235203",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity": "10",
+        "covered": "no",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4097381,
+          47.0690807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1257255111",
+      "properties": {
+        "@id": "way/1257255111",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4060935,
+          47.0716616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1259405370",
+      "properties": {
+        "@id": "way/1259405370",
+        "access": "customers",
+        "amenity": "parking",
+        "parking": "surface",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4060548,
+          47.0644617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1282141628",
+      "properties": {
+        "@id": "way/1282141628",
+        "access": "customers",
+        "amenity": "parking",
+        "capacity": "7",
+        "fee": "no",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4082845,
+          47.0650866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1291375628",
+      "properties": {
+        "@id": "way/1291375628",
+        "access": "customers",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.413817,
+          47.0757365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1298900863",
+      "properties": {
+        "@id": "way/1298900863",
+        "access": "private",
+        "amenity": "parking",
+        "layer": "-1",
+        "name": "Tiefgarage Quartier 4A",
+        "parking": "underground",
+        "surface": "paved",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4093321,
+          47.0646827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1314166214",
+      "properties": {
+        "@id": "way/1314166214",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "14",
+        "covered": "no",
+        "fee": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4148871,
+          47.0703699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1348682564",
+      "properties": {
+        "@id": "way/1348682564",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "source": "survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4227183,
+          47.07016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1354947595",
+      "properties": {
+        "@id": "way/1354947595",
+        "access": "private",
+        "amenity": "parking",
+        "building": "garages",
+        "building:levels": "3",
+        "parking": "multi-storey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4233921,
+          47.073081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1359797859",
+      "properties": {
+        "@id": "node/1359797859",
+        "amenity": "bicycle_parking",
+        "check_date": "2025-06-06",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.409336,
+          47.0694009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1359797862",
+      "properties": {
+        "@id": "node/1359797862",
+        "amenity": "bicycle_parking",
+        "check_date": "2024-04-14",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4099816,
+          47.0696915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1432129443",
+      "properties": {
+        "@id": "way/1432129443",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "surface": "asphalt",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4215779,
+          47.0641024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1434103460",
+      "properties": {
+        "@id": "node/1434103460",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "5",
+        "covered": "no",
+        "note": "graue Bügel",
+        "operator": "Stadt Graz",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4217249,
+          47.071587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1434109725",
+      "properties": {
+        "@id": "node/1434109725",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "capacity:area": "10",
+        "check_date": "2024-01-23",
+        "covered": "no",
+        "operator": "Stadt Graz",
+        "source:capacity": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4219804,
+          47.0731511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1480187473",
+      "properties": {
+        "@id": "node/1480187473",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "check_date:capacity": "2021-07-25",
+        "covered": "no",
+        "note": "2 grüne Bügel mit relativ großem Abstand."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.423777,
+          47.0694545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1480188146",
+      "properties": {
+        "@id": "node/1480188146",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "capacity:area": "9",
+        "operator": "Stadt Graz",
+        "source": "survey",
+        "source:capacity:area": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4235378,
+          47.0669442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1480188670",
+      "properties": {
+        "@id": "node/1480188670",
+        "FIXME": "check capacity",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "14",
+        "capacity:area": "15",
+        "check_date:capacity": "2021-07-04",
+        "covered": "no",
+        "operator": "Stadt Graz",
+        "source:capacity:area": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4236445,
+          47.0661459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1485785973",
+      "properties": {
+        "@id": "node/1485785973",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "capacity:area": "8",
+        "covered": "no",
+        "note": "4 grüne Bügel.",
+        "source": "survey",
+        "source:capacity:area": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4197869,
+          47.0747284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1567024619",
+      "properties": {
+        "@id": "way/1567024619",
+        "access": "private",
+        "amenity": "parking",
+        "parking": "surface",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4159843,
+          47.0716205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1628014244",
+      "properties": {
+        "@id": "node/1628014244",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "capacity:area": "10",
+        "covered": "no",
+        "fixme": "check capacity",
+        "operator": "Stadt Graz",
+        "source": "survey",
+        "source:capacity:area": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.422616,
+          47.0705912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1644384694",
+      "properties": {
+        "@id": "node/1644384694",
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "covered": "no",
+        "fee": "no",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4188442,
+          47.0731514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1644384697",
+      "properties": {
+        "@id": "node/1644384697",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "32",
+        "covered": "no",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4186899,
+          47.0733831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1748841710",
+      "properties": {
+        "@id": "node/1748841710",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4234836,
+          47.068526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1748841711",
+      "properties": {
+        "@id": "node/1748841711",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "check_date": "2025-06-17",
+        "covered": "no",
+        "operator": "Stadt Graz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4215469,
+          47.068737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1748841712",
+      "properties": {
+        "@id": "node/1748841712",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "check_date:capacity": "2021-07-04",
+        "covered": "no",
+        "note": "2 grüne Bügel."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4236063,
+          47.0687182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1748841716",
+      "properties": {
+        "@id": "node/1748841716",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "capacity:area": "10",
+        "covered": "no",
+        "note": "3 grüne Bügel.",
+        "operator": "Stadt Graz",
+        "source": "survey",
+        "source:capacity:area": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4240292,
+          47.0700791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1750247278",
+      "properties": {
+        "@id": "node/1750247278",
+        "FIXME": "check capacity",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "capacity:area": "13",
+        "covered": "no",
+        "operator": "Stadt Graz",
+        "source": "survey",
+        "source:capacity:area": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4217935,
+          47.0678213
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1750247293",
+      "properties": {
+        "@id": "node/1750247293",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "20",
+        "capacity:area": "19",
+        "covered": "no",
+        "note": "graue Einzelbügel",
+        "source": "survey",
+        "source:capacity": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4185808,
+          47.0710916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1750247297",
+      "properties": {
+        "@id": "node/1750247297",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "16",
+        "capacity:area": "17",
+        "covered": "no",
+        "note": "graue Einzelbügel",
+        "source": "survey",
+        "source:capacity:area": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4188574,
+          47.0711191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1750247303",
+      "properties": {
+        "@id": "node/1750247303",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "22",
+        "capacity:area": "17",
+        "covered": "yes",
+        "note": "graue Einzelbügel",
+        "operator": "Stadt Graz",
+        "source": "survey",
+        "source:capacity": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4191615,
+          47.0711477
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1763734781",
+      "properties": {
+        "@id": "node/1763734781",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4092713,
+          47.0688807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1763734784",
+      "properties": {
+        "@id": "node/1763734784",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "covered": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4063643,
+          47.0691084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1794088816",
+      "properties": {
+        "@id": "node/1794088816",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "capacity:area": "10",
+        "covered": "no",
+        "note": "3 grüne Bügel.",
+        "operator": "Stadt Graz",
+        "source": "survey",
+        "source:capacity:area": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4202864,
+          47.0738105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1822743208",
+      "properties": {
+        "@id": "node/1822743208",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "capacity:area": "9",
+        "covered": "no",
+        "note": "2 grüne Bügel.",
+        "operator": "Stadt Graz",
+        "source:capacity:area": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4239309,
+          47.0716878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1839226622",
+      "properties": {
+        "@id": "node/1839226622",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4186569,
+          47.0734834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1878542082",
+      "properties": {
+        "@id": "node/1878542082",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.418217,
+          47.0674908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1908136859",
+      "properties": {
+        "@id": "node/1908136859",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "30",
+        "covered": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4068117,
+          47.0699249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2164058992",
+      "properties": {
+        "@id": "node/2164058992",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "capacity:area": "10",
+        "covered": "no",
+        "operator": "Stadt Graz",
+        "source": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4239497,
+          47.0653303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2164059056",
+      "properties": {
+        "@id": "node/2164059056",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "capacity:area": "7",
+        "covered": "no",
+        "operator": "Stadt Graz",
+        "source": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4194415,
+          47.0688155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2164059078",
+      "properties": {
+        "@id": "node/2164059078",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "12",
+        "operator": "Stadt Graz",
+        "source": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4065344,
+          47.0708699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2164059089",
+      "properties": {
+        "@id": "node/2164059089",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity:area": "9",
+        "operator": "Stadt Graz",
+        "source": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4194124,
+          47.0716366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2164059091",
+      "properties": {
+        "@id": "node/2164059091",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity:area": "5",
+        "operator": "Stadt Graz",
+        "source": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4193858,
+          47.0716888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2164059127",
+      "properties": {
+        "@id": "node/2164059127",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "capacity:area": "26",
+        "covered": "no",
+        "operator": "Stadt Graz",
+        "source": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4197821,
+          47.0724813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2164059131",
+      "properties": {
+        "@id": "node/2164059131",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity": "10",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4190229,
+          47.0724855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2164059142",
+      "properties": {
+        "@id": "node/2164059142",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "capacity:area": "9",
+        "covered": "no",
+        "operator": "Stadt Graz",
+        "source": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4207261,
+          47.0725961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2164059237",
+      "properties": {
+        "@id": "node/2164059237",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "capacity:area": "11",
+        "covered": "no",
+        "operator": "Stadt Graz",
+        "source": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.418919,
+          47.0752738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2164059241",
+      "properties": {
+        "@id": "node/2164059241",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "capacity:area": "11",
+        "covered": "no",
+        "operator": "Stadt Graz",
+        "source": "Stadt Graz OGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4194806,
+          47.0753048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2206467140",
+      "properties": {
+        "@id": "node/2206467140",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity": "32",
+        "covered": "no",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4096891,
+          47.0692615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2482966104",
+      "properties": {
+        "@id": "node/2482966104",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "covered": "yes",
+        "note": "5 schmale eckige Stahlrahmen",
+        "operator": "Stadt Graz",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4205688,
+          47.0712507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2493098991",
+      "properties": {
+        "@id": "node/2493098991",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "14",
+        "covered": "no",
+        "note": "7 graue Bügel",
+        "operator": "Stadt Graz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4220319,
+          47.0713953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2493098992",
+      "properties": {
+        "@id": "node/2493098992",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "covered": "no",
+        "note": "5 graue Bügel",
+        "operator": "Stadt Graz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4196432,
+          47.0714077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2558583915",
+      "properties": {
+        "@id": "node/2558583915",
+        "amenity": "bicycle_parking",
+        "capacity": "12",
+        "covered": "yes",
+        "fixme": "capacity only approximate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.416007,
+          47.0706299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2668399243",
+      "properties": {
+        "@id": "node/2668399243",
+        "access": "private",
+        "amenity": "parking",
+        "layer": "-1",
+        "parking": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4095067,
+          47.0687858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2732153079",
+      "properties": {
+        "@id": "node/2732153079",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "covered": "no",
+        "description": "Einspurige",
+        "moped": "yes",
+        "motorcycle": "yes",
+        "operator": "Stadt Graz",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4101132,
+          47.0703558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2742176870",
+      "properties": {
+        "@id": "node/2742176870",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "covered": "yes",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4240064,
+          47.0741567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3578415648",
+      "properties": {
+        "@id": "node/3578415648",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "building"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4137242,
+          47.0659275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4498189197",
+      "properties": {
+        "@id": "node/4498189197",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "12",
+        "covered": "no",
+        "note": "graue Bügel",
+        "operator": "Stadt Graz",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4220771,
+          47.0717169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4716857250",
+      "properties": {
+        "@id": "node/4716857250",
+        "access": "private",
+        "amenity": "parking",
+        "layer": "-1",
+        "parking": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4234106,
+          47.0677369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4805829477",
+      "properties": {
+        "@id": "node/4805829477",
+        "addr:city": "Graz",
+        "addr:country": "AT",
+        "addr:housenumber": "35-41",
+        "addr:postcode": "8020",
+        "addr:street": "Köflacher Gasse",
+        "alt_name": "Graz Köflacher Bahnhof",
+        "name": "Graz Köflacherbahnhof",
+        "operator": "ÖBB-Infrastruktur AG",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:position": "0.5",
+        "railway:position:exact": "0.506",
+        "railway:ref": "Gkf",
+        "ref:IFOPT": "at:46:3029:1:zug",
+        "short_name": "Graz Köflacherbf",
+        "uic_name": "Graz Köflacherbahnhof",
+        "uic_ref": "8100843",
+        "wheelchair": "yes",
+        "wikidata": "Q98971798",
+        "wikipedia": "de:Graz Köflacher Bahnhof"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4129881,
+          47.0677697
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6316933585",
+      "properties": {
+        "@id": "node/6316933585",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "90",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4081179,
+          47.0690374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6333380749",
+      "properties": {
+        "@id": "node/6333380749",
+        "access": "customers",
+        "amenity": "parking",
+        "fee": "yes",
+        "layer": "-1",
+        "parking": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4081389,
+          47.0683212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6558333591",
+      "properties": {
+        "@id": "node/6558333591",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "34",
+        "covered": "no",
+        "note": "graue Bügel",
+        "operator": "Stadt Graz",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4212529,
+          47.0717919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9566845182",
+      "properties": {
+        "@id": "node/9566845182",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "covered": "no",
+        "fee": "no",
+        "note": "zwei graue Bügel",
+        "operator": "Stadt Graz",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4228702,
+          47.0718491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9566845183",
+      "properties": {
+        "@id": "node/9566845183",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "4",
+        "covered": "no",
+        "fee": "no",
+        "note": "zwei türkise Bügel",
+        "operator": "Stadt Graz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4222614,
+          47.0716706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9597759145",
+      "properties": {
+        "@id": "node/9597759145",
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "covered": "no",
+        "description": "4 grüne Bügel",
+        "fee": "no",
+        "operator": "Stadt Graz",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4207344,
+          47.0704976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9682989983",
+      "properties": {
+        "@id": "node/9682989983",
+        "access": "customers",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "safe_loops",
+        "capacity": "6",
+        "covered": "yes",
+        "operator": "Intercity Hotel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4183191,
+          47.0705974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10068701637",
+      "properties": {
+        "@id": "node/10068701637",
+        "access": "yes",
+        "amenity": "parking",
+        "capacity": "100",
+        "capacity:disabled": "2",
+        "fee": "yes",
+        "layer": "-1",
+        "operator": "Intercity Hotel",
+        "operator:type": "public",
+        "parking": "underground",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.418512,
+          47.0695714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10992660267",
+      "properties": {
+        "@id": "node/10992660267",
+        "amenity": "bicycle_parking"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.408125,
+          47.0705954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11203406979",
+      "properties": {
+        "@id": "node/11203406979",
+        "access": "customers",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "rack",
+        "capacity": "28",
+        "covered": "yes",
+        "operator": "bfi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4192646,
+          47.0731548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11232626861",
+      "properties": {
+        "@id": "node/11232626861",
+        "access": "private",
+        "amenity": "parking",
+        "layer": "-1",
+        "name": "Abgang Tiefgarage",
+        "parking": "underground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4085815,
+          47.0660691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11343132623",
+      "properties": {
+        "@id": "node/11343132623",
+        "access": "private",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "covered": "no",
+        "fee": "no",
+        "operator": "WEG Idlhofgasse 32",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4230266,
+          47.0681877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11591339265",
+      "properties": {
+        "@id": "node/11591339265",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "20",
+        "covered": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4097238,
+          47.0656985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11603032342",
+      "properties": {
+        "@id": "node/11603032342",
+        "access": "yes",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no",
+        "fee": "no",
+        "source": "survey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4192308,
+          47.0732107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11794988892",
+      "properties": {
+        "@id": "node/11794988892",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4102182,
+          47.0648099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12117175918",
+      "properties": {
+        "@id": "node/12117175918",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4132209,
+          47.07535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12119742420",
+      "properties": {
+        "@id": "node/12119742420",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4235904,
+          47.074317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12119743367",
+      "properties": {
+        "@id": "node/12119743367",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4235111,
+          47.0742938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12161266426",
+      "properties": {
+        "@id": "node/12161266426",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "capacity": "4",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4130411,
+          47.075653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12336816679",
+      "properties": {
+        "@id": "node/12336816679",
+        "amenity": "bicycle_parking",
+        "capacity": "12",
+        "covered": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.408378,
+          47.0747675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12891508078",
+      "properties": {
+        "@id": "node/12891508078",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4208437,
+          47.0725542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12891700841",
+      "properties": {
+        "@id": "node/12891700841",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "wall_loops",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4231209,
+          47.0709864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12912161732",
+      "properties": {
+        "@id": "node/12912161732",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "14",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4226529,
+          47.0727791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12912168170",
+      "properties": {
+        "@id": "node/12912168170",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "8",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4211049,
+          47.0735267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12921781653",
+      "properties": {
+        "@id": "node/12921781653",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "16",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4235743,
+          47.0742429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13238497982",
+      "properties": {
+        "@id": "node/13238497982",
+        "amenity": "bicycle_parking",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4107732,
+          47.0672637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13462609011",
+      "properties": {
+        "@id": "node/13462609011",
+        "access": "yes",
+        "addr:city": "Graz",
+        "addr:housenumber": "17",
+        "addr:postcode": "8020",
+        "addr:street": "Babenbergerstraße",
+        "amenity": "parking",
+        "capacity": "100",
+        "fee": "yes",
+        "layer": "-2",
+        "name": "Tiefgarage Babenbergerstraße",
+        "operator": "APCOA Parking",
+        "operator:type": "private",
+        "operator:wikidata": "Q296108",
+        "parking": "underground",
+        "payment:credit_cards": "yes",
+        "surface": "asphalt",
+        "website": "https://www.apcoa.at/parken/graz/babenbergerstrasse-graz-apcoa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4205582,
+          47.0730292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13470873188",
+      "properties": {
+        "@id": "node/13470873188",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "2",
+        "covered": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4084972,
+          47.0730723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13478074874",
+      "properties": {
+        "@id": "node/13478074874",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "12",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4107695,
+          47.0644737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13519577537",
+      "properties": {
+        "@id": "node/13519577537",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "10",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4120586,
+          47.0724883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13654255597",
+      "properties": {
+        "@id": "node/13654255597",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "12",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4091165,
+          47.0707038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14007008443",
+      "properties": {
+        "@id": "node/14007008443",
+        "amenity": "bicycle_parking",
+        "bicycle_parking": "stands",
+        "capacity": "6",
+        "covered": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.413185,
+          47.0752138
+        ]
+      }
+    }
+  ]
+}
