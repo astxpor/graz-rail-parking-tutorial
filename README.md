@@ -1,7 +1,7 @@
 # Graz rail stops and first/last mile parking
 
 This small web map looks at rail stops and nearby bike and car parking around Graz Hauptbahnhof and Koeflacher Bahnhof.
-The main goal is to compare what is around the two stations and also notice what is missing or incomplete in OpenStreetMap.
+The goal is to compare what is around the two stations and also notice what is missing/incomplete in OpenStreetMap.
 
 ## What this project is about
 When we look at a map of transport and parking, it is easy to treat the dots and numbers as a complete picture of real life.
