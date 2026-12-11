@@ -5,7 +5,14 @@ These are my working notes from building and testing the Graz rail stops and par
 ## Why these two stations
 I chose Graz Hauptbahnhof and Koflacher Bahnhof because they sit (fairly) close to each other while feeling very different as places to arrive or transfer. 
 In Overpass Turbo, I queried rail stations and halts together with bike parking and car parking so I could see how first and last mile options show up around them (in transport planning, people say "first and last mile" for the start or end of a trip, nobody is walking a literal mile just to park their bike)
-
+((The exact query being:
+[out:json][timeout:25];
+(
+  nwr["railway"~"^(station|halt)$"]({{bbox}});
+  nwr["amenity"="bicycle_parking"]({{bbox}});
+  nwr["amenity"="parking"]({{bbox}});
+);
+out center tags;))
 ## How the pieces connect
 Most of the work happens in app.js, it reads data/graz-rail-parking.geojson, puts the markers onto the map in index.html, and uses style.css so the layout stays clean.
 One detail I noticed is that the summary counts depend on what is currently inside the map frame. Moving or zooming changes the numbers, which is helpful for comparing areas, though it also means the counts are tied to the current view.
