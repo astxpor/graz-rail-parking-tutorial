@@ -57,7 +57,6 @@ fetch("./data/graz-rail-parking.geojson")
         );
       }
     }).addTo(map);
-    
 
     updateStats();
     map.on("moveend", updateStats);
