@@ -10,9 +10,9 @@ L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
 const points = [];
 
 function getColor(tags) {
-  if (tags.railway) return "#7b0e07";                 // Red: Rail (offical ÖBB Railjet color ;)
+  if (tags.railway) return "#7b0e07";                       // Red: Rail (offical ÖBB Railjet color ;)
   if (tags.amenity === "bicycle_parking") return "#6bc355"; // Green: Bike
-  return "#2c5fce";                                   // Blue: Car
+  return "#2c5fce";                                         // Blue: Car
 }
 
 function updateStats() {
